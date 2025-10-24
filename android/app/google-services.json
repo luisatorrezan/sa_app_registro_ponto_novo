@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1031449070259",
+    "project_id": "sa-app-registro-ponto",
+    "storage_bucket": "sa-app-registro-ponto.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1031449070259:android:b72e1517c2b9848f647ec6",
+        "android_client_info": {
+          "package_name": "com.example.sa_app_registro_ponto"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgdgHTkbLzlxCinUDusn_L5-SeC-lSPTM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1031449070259:android:7b69d01cd7b53e53647ec6",
+        "android_client_info": {
+          "package_name": "com.example.sa_app_registro_ponto_novo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgdgHTkbLzlxCinUDusn_L5-SeC-lSPTM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
